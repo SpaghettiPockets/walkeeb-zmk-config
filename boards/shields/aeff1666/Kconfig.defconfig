@@ -1,0 +1,6 @@
+if SHIELD_AEFF1666
+
+config ZMK_KEYBOARD_NAME
+    default "AEFF1666"
+
+endif

@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-foreach ($keyboard in @('maple65', 'walkeeb_v2')) {
+foreach ($keyboard in @('maple65', 'walkeeb_v2', 'aeff1666')) {
     $configPath = Join-Path $ConfigDirectory ($keyboard + '.conf')
     $sleepValues = @(Get-Content -LiteralPath $configPath | ForEach-Object {
         if ($_ -cmatch '^\s*CONFIG_ZMK_SLEEP\s*=\s*(.*?)\s*$') {

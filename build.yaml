@@ -8,3 +8,6 @@ include:
   - board: nice_nano_v2
     shield: settings_reset
     artifact-name: settings-reset-nice_nano_v2
+  - board: nice_nano_v2
+    shield: aeff1666
+    artifact-name: aeff1666-nice_nano_v2
